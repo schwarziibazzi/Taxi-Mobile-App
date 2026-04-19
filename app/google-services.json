@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "197703601293",
+    "project_id": "dwu-taxi-service",
+    "storage_bucket": "dwu-taxi-service.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197703601293:android:048df3616dde4faa6d26c4",
+        "android_client_info": {
+          "package_name": "com.example.flyingfoxtaxirideapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZAInnRj9gt6Lpq1VXUfFGLOHP4mlQ9N4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
